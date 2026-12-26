@@ -1,0 +1,19 @@
+name: Test Homebrew Formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  brew-install-test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tap, install, and test delta-t
+        run: |
+          brew tap ThatRetiredDude/tap "${{ github.workspace }}"
+          brew install --verbose ThatRetiredDude/tap/delta-t
+          brew test ThatRetiredDude/tap/delta-t
+          delta-t --version
