@@ -6,14 +6,17 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   brew-install-test:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Tap, install, and test delta-t
         run: |
-          brew tap ThatRetiredDude/tap "${{ github.workspace }}"
+          brew tap ThatRetiredDude/tap "${GITHUB_WORKSPACE}"
           brew install --verbose ThatRetiredDude/tap/delta-t
           brew test ThatRetiredDude/tap/delta-t
           delta-t --version
