@@ -3,8 +3,8 @@ class DeltaT < Formula
 
   desc "Defender vs. Attacker Time Margin (Δt = τ_A − τ_D) vulnerability triage CLI"
   homepage "https://deltat.dev"
-  url "https://github.com/ThatRetiredDude/delta-t/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "2123a3f9df91279506929f200e0a16c3ba4a056b27f80e2bb0e76c0b5ce2d9cb"
+  url "https://github.com/ThatRetiredDude/delta-t/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "3ddb0fcc90a024350e3b4ecb4063901d32fdd86e7cf55c37a9c71bf097dfb8ad"
   license "Apache-2.0"
 
   depends_on "python@3.12"
