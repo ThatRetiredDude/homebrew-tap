@@ -1,8 +1,8 @@
 class SafariPilot < Formula
   desc "Live macOS Safari control for Google Antigravity and MCP agents"
   homepage "https://github.com/ThatRetiredDude/safari-pilot"
-  url "https://github.com/ThatRetiredDude/safari-pilot/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "e208179febd7c9135bb1875eec2093012c9042edae45e01df4c787e981988d1f"
+  url "https://github.com/ThatRetiredDude/safari-pilot/archive/refs/tags/v1.1.2.tar.gz"
+  sha256 "421bfb5aaab06ee00e0a8946844145eb2f8f7b561ae6e42b231208a1dc3a8577"
   license "Apache-2.0"
 
   depends_on :macos
